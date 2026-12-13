@@ -1,0 +1,2 @@
+tanggal,kegiatan,yang dikerjakan,hasil,umpan balik mitra,rencana perbaikan
+2026-12-13,P7 segmentasi,"Bandingkan ambang, K-means, region growing, watershed; modul segmentasi.py",Akurasi kelas 1.000; galat jumlah 0.25,Kontur daun pada overlay sudah akurat; perlu validasi ambang kelas mutu dan bercak bertumpuk,Akuisisi foto daun teh nyata pasca-UTS dan kalibrasi ulang parameter pada kondisi lapangan
